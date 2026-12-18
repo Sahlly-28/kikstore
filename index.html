@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0a0a0a">
+  <meta name="description" content="Kik Store — каталог приложений для Android">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <title>Kik Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="splash">
+    <div class="logo">KIK STORE</div>
+    <div class="ld"></div>
+    <p id="tip"></p>
+  </div>
+
+  <div id="app" hidden>
+    <main id="view"></main>
+    <nav class="bar" aria-label="Основная навигация">
+      <button data-tab="apps" class="on">Приложения</button>
+      <button data-tab="news">Новости</button>
+      <button data-tab="publish">Выложить</button>
+      <button data-tab="profile">Профиль</button>
+    </nav>
+  </div>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
